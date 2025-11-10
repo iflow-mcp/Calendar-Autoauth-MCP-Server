@@ -1,11 +1,11 @@
 {
-  "name": "@gongrzhe/server-calendar-autoauth-mcp",
+  "name": "@iflow-mcp/calendar-autoauth-mcp-server",
   "version": "1.0.2",
   "description": "A Model Context Protocol server for Google Calendar integration with auto authentication",
   "main": "build/index.js",
   "type": "module",
   "bin": {
-    "server-calendar-autoauth-mcp": "./build/index.js"
+    "calendar-autoauth-mcp-server": "./build/index.js"
   },
   "scripts": {
     "build": "tsc",
